@@ -33,6 +33,12 @@
   /// Custom content for the footer.
   /// -> none | content
   footer: none,
+  /// Custom letterhead header for optional corporate design displayed at the top of every page. Use place() to not affect existing content.
+  /// -> none | content
+  letterhead-header: none,
+  /// Custom letterhead footer for optional corporate design displayed at the bottom of every page. Use place() to not affect existing content.
+  /// -> none | content
+  letterhead-footer: none,
   /// Whether to display folding marks on the left margin.
   /// -> bool
   folding-marks: true,
@@ -253,6 +259,8 @@
 
     header: header,
     footer: footer,
+    letterhead-header: letterhead-header,
+    letterhead-footer: letterhead-footer,
 
     folding-marks: folding-marks,
     hole-mark: hole-mark,
